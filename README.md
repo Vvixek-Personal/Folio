@@ -63,3 +63,14 @@ For production, replace local URLs with the deployed domain. Enable the Google D
 ## Deployment
 
 Push the `main` branch to the connected GitHub repository. Vercel builds and deploys automatically. Add all environment variables to the Vercel Production environment, then redeploy after changing them.
+
+---
+
+## Creator & Brand
+
+**Created and maintained by Vivek Singh**  
+**Glow Labs** — independent software projects and product experiments.
+
+- GitHub: [@Vvixek-Personal](https://github.com/Vvixek-Personal)
+
+© 2026 Vivek Singh · Glow Labs. All rights reserved unless a separate license in this repository states otherwise.
