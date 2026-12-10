@@ -1,4 +1,35 @@
+<div align="center">
+
 # Folio
+
+### A collaborative workspace for tasks, projects, pages, planning and team activity.
+
+<sub>WEB APPLICATION · A project by **Vivek Singh / Glow Labs**</sub>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/NEXT.JS-16-000000?style=for-the-badge" alt="NEXT.JS 16" />
+<img src="https://img.shields.io/badge/REACT-19-61DAFB?style=for-the-badge" alt="REACT 19" />
+<img src="https://img.shields.io/badge/TYPESCRIPT-WEB-3178C6?style=for-the-badge" alt="TYPESCRIPT WEB" />
+<img src="https://img.shields.io/badge/POSTGRESQL-DATABASE-4169E1?style=for-the-badge" alt="POSTGRESQL DATABASE" />
+
+<br/><br/>
+
+<a href="https://github.com/Vvixek-Personal/Folio"><img src="https://img.shields.io/badge/EXPLORE%20SOURCE-24292F?style=for-the-badge&logo=github&logoColor=white" alt="EXPLORE SOURCE" /></a>
+&nbsp;
+<a href="https://github.com/Vvixek-Personal/Folio#local-development"><img src="https://img.shields.io/badge/GET%20STARTED-2563EB?style=for-the-badge&logo=rocket&logoColor=white" alt="GET STARTED" /></a>
+&nbsp;
+<a href="https://github.com/Vvixek-Personal/Folio/issues"><img src="https://img.shields.io/badge/ISSUES%20%26%20FEEDBACK-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="ISSUES & FEEDBACK" /></a>
+&nbsp;
+<a href="https://github.com/Vvixek-Personal"><img src="https://img.shields.io/badge/CONNECT%20WITH%20ME-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="CONNECT WITH ME" /></a>
+
+<br/><br/>
+
+<sub>Created and maintained by **Vivek Singh · Glow Labs**</sub>
+
+</div>
+
+---
 
 Folio is a calm, collaborative workspace for tasks, projects, pages, calendar planning, team activity, and Google Drive connections.
 
@@ -66,11 +97,36 @@ Push the `main` branch to the connected GitHub repository. Vercel builds and dep
 
 ---
 
-## Creator & Brand
+---
 
-**Created and maintained by Vivek Singh**  
-**Glow Labs** — independent software projects and product experiments.
+## ✦ Connect with me
 
-- GitHub: [@Vvixek-Personal](https://github.com/Vvixek-Personal)
+<div align="center">
 
-© 2026 Vivek Singh · Glow Labs. All rights reserved unless a separate license in this repository states otherwise.
+<a href="https://github.com/Vvixek-Personal">
+  <img src="https://avatars.githubusercontent.com/u/291766505?v=4" alt="Vivek Singh — GitHub profile avatar" width="112" />
+</a>
+
+### Vivek Singh
+
+**Glow Labs** · Independent software projects and product experiments
+
+<a href="https://github.com/Vvixek-Personal">
+  <img src="https://img.shields.io/badge/GITHUB-@Vvixek-Personal-181717?style=for-the-badge&logo=github&logoColor=white" alt="Visit Vivek Singh on GitHub" />
+</a>
+&nbsp;
+<a href="https://github.com/Vvixek-Personal?tab=repositories">
+  <img src="https://img.shields.io/badge/ALL%20PROJECTS-EXPLORE-4C6EF5?style=for-the-badge&logo=github&logoColor=white" alt="Explore all public repositories" />
+</a>
+
+<br/><br/>
+
+[GitHub Profile](https://github.com/Vvixek-Personal) · [All Repositories](https://github.com/Vvixek-Personal?tab=repositories) · [Folio Source Code](https://github.com/Vvixek-Personal/Folio)
+
+<br/>
+
+<sub>Built and maintained by **Vivek Singh · Glow Labs**</sub>
+
+</div>
+
+© 2026 Vivek Singh · Glow Labs.
