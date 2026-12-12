@@ -2,131 +2,140 @@
 
 # Folio
 
-### A collaborative workspace for tasks, projects, pages, planning and team activity.
+### A calmer workspace for projects, tasks, notes and teams.
 
-<sub>WEB APPLICATION · A project by **Vivek Singh / Glow Labs**</sub>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/NEXT.JS-16-000000?style=for-the-badge" alt="NEXT.JS 16" />
-<img src="https://img.shields.io/badge/REACT-19-61DAFB?style=for-the-badge" alt="REACT 19" />
-<img src="https://img.shields.io/badge/TYPESCRIPT-WEB-3178C6?style=for-the-badge" alt="TYPESCRIPT WEB" />
-<img src="https://img.shields.io/badge/POSTGRESQL-DATABASE-4169E1?style=for-the-badge" alt="POSTGRESQL DATABASE" />
-
-<br/><br/>
-
-<a href="https://github.com/Vvixek-Personal/Folio"><img src="https://img.shields.io/badge/EXPLORE%20SOURCE-24292F?style=for-the-badge&logo=github&logoColor=white" alt="EXPLORE SOURCE" /></a>
-&nbsp;
-<a href="https://github.com/Vvixek-Personal/Folio#local-development"><img src="https://img.shields.io/badge/GET%20STARTED-2563EB?style=for-the-badge&logo=rocket&logoColor=white" alt="GET STARTED" /></a>
-&nbsp;
-<a href="https://github.com/Vvixek-Personal/Folio/issues"><img src="https://img.shields.io/badge/ISSUES%20%26%20FEEDBACK-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="ISSUES & FEEDBACK" /></a>
-&nbsp;
-<a href="https://github.com/Vvixek-Personal"><img src="https://img.shields.io/badge/CONNECT%20WITH%20ME-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="CONNECT WITH ME" /></a>
-
-<br/><br/>
-
-<sub>Created and maintained by **Vivek Singh · Glow Labs**</sub>
-
-</div>
-
----
-
-Folio is a calm, collaborative workspace for tasks, projects, pages, calendar planning, team activity, and Google Drive connections.
-
-## What is included
-
-- **Authentication**: Google OAuth, email/password, and guest (anonymous) accounts with server-side sessions
-- Workspace dashboard with tasks, projects, pages, calendar, team members, activity, Studio (events, library, goals, decisions, rituals, focus sessions), and saved editable Alkane diagrams
-- Profile, Connectors, and Workspace Settings views
-- Optional Google Drive connector with storage quota metrics (no file sync)
-
-## Local development
-
-```bash
-npm install
-npm run dev
-```
-
-Useful checks:
-
-```bash
-npm run typecheck
-npm run build
-```
-
-## Environment variables
-
-Copy `.env.example` to `.env.local` and set:
-
-```env
-DATABASE_URL=
-GOOGLE_CLIENT_ID=
-GOOGLE_CLIENT_SECRET=
-GOOGLE_REDIRECT_URI=http://localhost:3000/api/auth/google/callback
-GOOGLE_DRIVE_REDIRECT_URI=http://localhost:3000/api/connectors/google/callback
-DRIVE_TOKEN_ENCRYPTION_KEY=
-```
-
-`DRIVE_TOKEN_ENCRYPTION_KEY` is a private random value. Never commit it or share it publicly.
-
-## Database migrations
-
-Run these SQL migrations against the configured PostgreSQL database:
-
-1. `drizzle/0001_add_google_auth.sql`
-2. `drizzle/0002_drive_connections.sql`
-3. `drizzle/0003_studio.sql`
-4. `drizzle/0004_alkane_documents.sql`
-
-The Drive connector stores an encrypted refresh token and account metadata. Folio does not read or sync Drive files.
-
-## Google OAuth setup
-
-Create a Google OAuth 2.0 Web application client and add the exact origins and callback URLs:
-
-- JavaScript origin: `http://localhost:3000`
-- JavaScript origin: your production domain
-- Sign-in callback: `http://localhost:3000/api/auth/google/callback`
-- Drive callback: `http://localhost:3000/api/connectors/google/callback`
-
-For production, replace local URLs with the deployed domain. Enable the Google Drive API in the same Google Cloud project. During OAuth testing, add the Gmail under **Google Auth Platform → Audience → Test users**.
-
-## Deployment
-
-Push the `main` branch to the connected GitHub repository. Vercel builds and deploys automatically. Add all environment variables to the Vercel Production environment, then redeploy after changing them.
-
----
-
----
-
-## ✦ Connect with me
-
-<div align="center">
-
-<a href="https://github.com/Vvixek-Personal">
-  <img src="https://avatars.githubusercontent.com/u/291766505?v=4" alt="Vivek Singh — GitHub profile avatar" width="112" />
-</a>
-
-### Vivek Singh
-
-**Glow Labs** · Independent software projects and product experiments
-
-<a href="https://github.com/Vvixek-Personal">
-  <img src="https://img.shields.io/badge/GITHUB-@Vvixek-Personal-181717?style=for-the-badge&logo=github&logoColor=white" alt="Visit Vivek Singh on GitHub" />
-</a>
-&nbsp;
-<a href="https://github.com/Vvixek-Personal?tab=repositories">
-  <img src="https://img.shields.io/badge/ALL%20PROJECTS-EXPLORE-4C6EF5?style=for-the-badge&logo=github&logoColor=white" alt="Explore all public repositories" />
-</a>
-
-<br/><br/>
-
-[GitHub Profile](https://github.com/Vvixek-Personal) · [All Repositories](https://github.com/Vvixek-Personal?tab=repositories) · [Folio Source Code](https://github.com/Vvixek-Personal/Folio)
+Bring everyday planning and collaborative work into one structured workspace.
 
 <br/>
 
-<sub>Built and maintained by **Vivek Singh · Glow Labs**</sub>
+<img src="https://img.shields.io/badge/NEXT.JS-16-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/REACT-19-61DAFB?style=for-the-badge&logo=react&logoColor=white" alt="React" />
+<img src="https://img.shields.io/badge/TYPESCRIPT-WEB-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/POSTGRESQL-DATABASE-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+
+<br/><br/>
+
+<a href="https://github.com/Vvixek-Personal/Folio"><img src="https://img.shields.io/badge/VIEW-REPOSITORY-161B22?style=for-the-badge&logo=github&logoColor=white" alt="View repository" /></a>
+<a href="https://github.com/Vvixek-Personal/Folio/issues"><img src="https://img.shields.io/badge/REPORT-AN_ISSUE-E5322D?style=for-the-badge" alt="Report an issue" /></a>
+
+<br/><br/>
+
+**Created by Vivek Singh · Glow Labs**
 
 </div>
+
+---
+
+## Overview
+
+Folio is a web-based workspace built with Next.js, React, TypeScript and PostgreSQL. It combines task management, project planning, editable pages and team activity in one application.
+
+It is designed for both structured work (tasks, due dates and team assignments) and less structured work (notes, plans and documents).
+
+## Workspace features
+
+- **Overview and inbox:** a central view for workspace activity and items that need attention.
+- **Tasks and projects:** organize work by status, priority, project, due date and assignee.
+- **Pages and notes:** create documents with a rich-text editor, formatting, highlights, task lists, icons and cover styles.
+- **Page templates:** start from meeting notes, project briefs, weekly plans or journal layouts.
+- **Calendar and planning views:** work with dated tasks and workspace planning areas.
+- **Team workspace:** manage members, roles, invitations and activity history.
+- **Goals, decisions and focus areas:** keep related planning material together.
+- **Apps and studio areas:** access app and studio surfaces included in the current interface.
+- **Profile and connectors:** manage profile and connection settings.
+- **Google Drive connector:** authorize a Drive account and view its connection/storage summary. The current connector UI does not browse or sync Drive files.
+
+Available sections may evolve as development continues. Check the current source for the latest behavior.
+
+## Stack
+
+| Area | Technology |
+| --- | --- |
+| Web framework | Next.js 16 |
+| UI | React 19 and TypeScript |
+| Styling | Tailwind CSS |
+| Rich-text editing | Tiptap |
+| Database | PostgreSQL |
+| Data access | Drizzle ORM |
+| Authentication | Email/guest sessions and Google OAuth |
+| Icons | Lucide |
+
+## Run locally
+
+Requirements: Node.js supported by the installed Next.js release, npm and a PostgreSQL database for persistent workspace features.
+
+~~~bash
+git clone https://github.com/Vvixek-Personal/Folio.git
+cd Folio
+npm install
+cp .env.example .env.local
+~~~
+
+On Windows, copy .env.example to .env.local using File Explorer or PowerShell.
+
+### Configure environment
+
+| Variable | Purpose |
+| --- | --- |
+| <code>DATABASE_URL</code> | PostgreSQL connection string; required for database-backed features |
+| <code>GOOGLE_CLIENT_ID</code> | Google OAuth client ID |
+| <code>GOOGLE_CLIENT_SECRET</code> | Google OAuth client secret |
+| <code>GOOGLE_REDIRECT_URI</code> | Must match an authorized redirect URI in Google Cloud Console |
+
+The example local redirect URI is <code>http://localhost:3000/api/auth/google/callback</code>. Configure the same URI in your Google OAuth client if you enable that flow.
+
+Keep .env.local out of version control. Never commit a database password, OAuth client secret or other private credential.
+
+### Start development
+
+~~~bash
+npm run dev
+~~~
+
+Open <code>http://localhost:3000</code>.
+
+### Other commands
+
+| Command | Purpose |
+| --- | --- |
+| <code>npm run build</code> | Build the Alkane app bundle and Next.js application |
+| <code>npm run start</code> | Start the production server |
+| <code>npm run lint</code> | Run ESLint |
+| <code>npm run typecheck</code> | Run TypeScript checks |
+
+## Database
+
+The schema is defined in <code>src/db/schema.ts</code>, with PostgreSQL tables for users, sessions, workspaces, members, pages, tasks, activity and invitations. SQL migration files are stored in <code>drizzle/</code>.
+
+Set up a development database and apply the checked-in schema changes before relying on persistent workspace features. Review migrations before applying them to any database containing valuable data.
+
+## Security and privacy
+
+Folio uses server-side session handling and stores hashed session tokens in the database. Password handling and Google OAuth flows are implemented in the source. Production deployments should use HTTPS, a trusted PostgreSQL service, restricted environment variables and a reviewed OAuth configuration.
+
+Google Drive is an optional connector. Grant only the permissions needed for the integration and review the consent screen before authorizing an account.
+
+## Project structure
+
+~~~text
+src/
+├── app/        # Next.js pages and API route handlers
+├── components/ # Workspace views, editors and shared UI
+├── db/         # Drizzle database connection and schema
+└── lib/        # Authentication, workspace services and shared types
+drizzle/        # PostgreSQL SQL migrations
+apps/alkane/    # Bundled companion application and build assets
+scripts/        # Build helpers
+~~~
+
+## License
+
+No LICENSE file is currently present. All rights remain with the respective copyright holder unless a license is added.
+
+## Creator
+
+**Vivek Singh** · **Glow Labs**
+
+GitHub: [@Vvixek-Personal](https://github.com/Vvixek-Personal)
 
 © 2026 Vivek Singh · Glow Labs.
