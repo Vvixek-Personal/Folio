@@ -1,3 +1,17 @@
+<!-- GLOW-LABS-README-HERO:START -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=205&section=header&color=0%3A334155%2C100%3A6B8F71&text=Folio&fontSize=52&fontColor=FFFFFF&fontAlignY=36&desc=A%20workspace%20for%20work%20that%20matters&descAlignY=58&animation=fadeIn" alt="Folio banner" />
+</p>
+<p align="center">
+  <a href="https://github.com/Vvixek-Personal/Folio"><img src="https://img.shields.io/github/stars/Vvixek-Personal/Folio?style=for-the-badge&logo=github&label=stars" alt="GitHub stars" /></a>
+  <img src="https://img.shields.io/github/commit-activity/t/Vvixek-Personal/Folio?style=for-the-badge&logo=git&label=total%20commits" alt="Total commits" />
+  <img src="https://img.shields.io/github/forks/Vvixek-Personal/Folio?style=for-the-badge&logo=github&label=forks" alt="Forks" />
+  <img src="https://img.shields.io/github/issues/Vvixek-Personal/Folio?style=for-the-badge&logo=github&label=issues" alt="Open issues" />
+  <img src="https://img.shields.io/github/last-commit/Vvixek-Personal/Folio/main?style=for-the-badge&logo=github&label=last%20commit" alt="Last commit" />
+  <img src="https://img.shields.io/github/contributors/Vvixek-Personal/Folio?style=for-the-badge&logo=github&label=contributors" alt="Contributors" />
+</p>
+<!-- GLOW-LABS-README-HERO:END -->
+
 <div align="center">
 
 # Folio
