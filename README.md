@@ -172,3 +172,23 @@ Maintained by **Vivek Singh** · **Glow Labs**.
 - **GitHub:** [@Vvixek-Personal](https://github.com/Vvixek-Personal)
 - **Studio:** Glow Labs
 
+---
+
+## Additional project notes
+
+
+## Project usage and customization
+
+Folio is intended to present work and project information in a clear portfolio format. When customizing it, update the content, links and visual assets together so that the public-facing page remains consistent and all navigation targets work.
+
+### Content checklist
+
+- Use concise project descriptions that explain the problem, approach and outcome.
+- Link only to repositories, demos and social profiles that are intended to be public.
+- Add meaningful alternative text to informative images and avoid using text embedded only inside images.
+- Check that external links, contact actions and project cards resolve correctly.
+- Review the page on mobile, tablet and desktop widths before publishing.
+
+### Maintenance
+
+Keep dependencies aligned with the package manager lockfile, run the available lint/build checks before deployment, and avoid committing local environment files or private credentials. Replace sample content with verified project information rather than invented metrics or testimonials.
